@@ -1,3 +1,5 @@
+import persegi
+
 while True:
     print("\n================================")
     print("       GEOMETRY CALCULATOR")
@@ -12,7 +14,13 @@ while True:
     pilihan = input("Pilihan: ")
 
     if pilihan == "1":
-        pass
+        sisi = float(input("Masukkan sisi: "))
+
+        hasil_luas = persegi.luas(sisi)
+        hasil_keliling = persegi.keliling(sisi)
+
+        print("Luas     :", round(hasil_luas, 2))
+        print("Keliling :", round(hasil_keliling, 2))
 
     elif pilihan == "2":
         pass
@@ -29,5 +37,6 @@ while True:
 
     else:
         print("Pilihan tidak valid.")
+       
 
-
+    
